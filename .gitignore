@@ -1,0 +1,51 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+.gradle/
+modules/*/android/build/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files: .env has the Gemini key (.env.example shows the format)
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# tests: what build.mjs bundles from each suite
+tests/*.cjs
+
+# generated native folders
+/ios
+/android
+
+# Samsung Health Data SDK: its license does not allow redistributing it, so each
+# developer downloads it (README). .easignore still uploads the .aar to EAS builds.
+vendor/samsung-health/
