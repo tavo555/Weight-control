@@ -1,0 +1,2267 @@
+{
+ "source": "USDA FoodData Central: SR Legacy (2018-04) y FNDDS (2024-10-31). Dominio público, CC0 1.0. https://fdc.nal.usda.gov",
+ "foods": [
+  {
+   "id": 173423,
+   "name": "Huevo estrellado",
+   "aliases": [
+    "huevo frito"
+   ],
+   "unit": "g",
+   "calories": 196,
+   "proteinG": 13.6,
+   "carbsG": 0.8,
+   "fatG": 14.8,
+   "piece": 46
+  },
+  {
+   "id": 172187,
+   "name": "Huevo revuelto",
+   "aliases": [],
+   "unit": "g",
+   "calories": 149,
+   "proteinG": 10,
+   "carbsG": 1.6,
+   "fatG": 11,
+   "piece": 61,
+   "cup": 220,
+   "tbsp": 13.7,
+   "gramsPerMl": 0.93
+  },
+  {
+   "id": 173424,
+   "name": "Huevo cocido",
+   "aliases": [
+    "huevo duro",
+    "huevo hervido"
+   ],
+   "unit": "g",
+   "calories": 155,
+   "proteinG": 12.6,
+   "carbsG": 1.1,
+   "fatG": 10.6,
+   "piece": 50
+  },
+  {
+   "id": 171287,
+   "name": "Huevo crudo",
+   "aliases": [],
+   "unit": "g",
+   "calories": 143,
+   "proteinG": 12.6,
+   "carbsG": 0.7,
+   "fatG": 9.5,
+   "piece": 50
+  },
+  {
+   "id": 172183,
+   "name": "Clara de huevo",
+   "aliases": [
+    "clara"
+   ],
+   "unit": "g",
+   "calories": 52,
+   "proteinG": 10.9,
+   "carbsG": 0.7,
+   "fatG": 0.2,
+   "piece": 33,
+   "cup": 243,
+   "gramsPerMl": 1.027
+  },
+  {
+   "id": 2707823,
+   "name": "Tortilla de maíz",
+   "aliases": [
+    "tortilla"
+   ],
+   "unit": "g",
+   "calories": 218,
+   "proteinG": 5.7,
+   "carbsG": 44.6,
+   "fatG": 2.9,
+   "piece": 28,
+   "sizes": {
+    "mediano": 28,
+    "grande": 44
+   }
+  },
+  {
+   "id": 2707824,
+   "name": "Tortilla de harina",
+   "aliases": [],
+   "unit": "g",
+   "calories": 306,
+   "proteinG": 8.2,
+   "carbsG": 49.4,
+   "fatG": 8,
+   "piece": 45,
+   "sizes": {
+    "chico": 33,
+    "mediano": 45,
+    "grande": 71
+   }
+  },
+  {
+   "id": 167525,
+   "name": "Tostada",
+   "aliases": [
+    "tostada de maíz"
+   ],
+   "unit": "g",
+   "calories": 474,
+   "proteinG": 6.2,
+   "carbsG": 64.4,
+   "fatG": 23.4,
+   "piece": 12.3
+  },
+  {
+   "id": 2708202,
+   "name": "Totopos",
+   "aliases": [
+    "chips de tortilla"
+   ],
+   "unit": "g",
+   "calories": 472,
+   "proteinG": 7.1,
+   "carbsG": 67.8,
+   "fatG": 20.7,
+   "piece": 3
+  },
+  {
+   "id": 2707664,
+   "name": "Bolillo",
+   "aliases": [
+    "telera"
+   ],
+   "unit": "g",
+   "calories": 318,
+   "proteinG": 10.7,
+   "carbsG": 55.8,
+   "fatG": 5.8,
+   "piece": 117,
+   "sizes": {
+    "chico": 76,
+    "mediano": 117,
+    "grande": 162
+   }
+  },
+  {
+   "id": 174924,
+   "name": "Pan blanco de caja",
+   "aliases": [
+    "pan de caja",
+    "pan blanco",
+    "pan de molde"
+   ],
+   "unit": "g",
+   "calories": 266,
+   "proteinG": 8.9,
+   "carbsG": 49.4,
+   "fatG": 3.3,
+   "piece": 29,
+   "slice": 29
+  },
+  {
+   "id": 172688,
+   "name": "Pan integral",
+   "aliases": [
+    "pan de caja integral",
+    "pan integral de caja",
+    "pan de molde integral"
+   ],
+   "unit": "g",
+   "calories": 252,
+   "proteinG": 12.5,
+   "carbsG": 42.7,
+   "fatG": 3.5,
+   "piece": 32,
+   "slice": 32
+  },
+  {
+   "id": 2707669,
+   "name": "Pan dulce",
+   "aliases": [],
+   "unit": "g",
+   "calories": 371,
+   "proteinG": 9.1,
+   "carbsG": 56.4,
+   "fatG": 12.2,
+   "piece": 93,
+   "sizes": {
+    "chico": 70,
+    "mediano": 93,
+    "grande": 116
+   }
+  },
+  {
+   "id": 2707675,
+   "name": "Concha",
+   "aliases": [
+    "concha de vainilla",
+    "concha de chocolate"
+   ],
+   "unit": "g",
+   "calories": 374,
+   "proteinG": 8.7,
+   "carbsG": 56.4,
+   "fatG": 12.8,
+   "piece": 93,
+   "sizes": {
+    "chico": 70,
+    "mediano": 93
+   }
+  },
+  {
+   "id": 171867,
+   "name": "Galleta María",
+   "aliases": [],
+   "unit": "g",
+   "calories": 406,
+   "proteinG": 7.1,
+   "carbsG": 70.5,
+   "fatG": 10.6,
+   "piece": 5.6
+  },
+  {
+   "id": 172746,
+   "name": "Galletas saladas",
+   "aliases": [
+    "saladitas",
+    "galletas soda"
+   ],
+   "unit": "g",
+   "calories": 418,
+   "proteinG": 9.5,
+   "carbsG": 74.1,
+   "fatG": 8.6,
+   "piece": 3
+  },
+  {
+   "id": 2708304,
+   "name": "Hot cakes",
+   "aliases": [
+    "hotcakes",
+    "hot cake",
+    "panqueques"
+   ],
+   "unit": "g",
+   "calories": 282,
+   "proteinG": 7.4,
+   "carbsG": 35.3,
+   "fatG": 12.1,
+   "piece": 50
+  },
+  {
+   "id": 173904,
+   "name": "Avena en hojuelas",
+   "aliases": [
+    "avena cruda",
+    "hojuelas de avena",
+    "avena seca"
+   ],
+   "unit": "g",
+   "calories": 379,
+   "proteinG": 13.2,
+   "carbsG": 67.7,
+   "fatG": 6.5,
+   "cup": 81,
+   "gramsPerMl": 0.342
+  },
+  {
+   "id": 171675,
+   "name": "Avena cocida",
+   "aliases": [
+    "avena cocida con agua",
+    "avena con agua"
+   ],
+   "unit": "g",
+   "calories": 71,
+   "proteinG": 2.5,
+   "carbsG": 12,
+   "fatG": 1.5,
+   "cup": 234,
+   "gramsPerMl": 0.989
+  },
+  {
+   "id": 171646,
+   "name": "Granola",
+   "aliases": [],
+   "unit": "g",
+   "calories": 489,
+   "proteinG": 13.7,
+   "carbsG": 53.9,
+   "fatG": 24.3,
+   "cup": 122,
+   "gramsPerMl": 0.516
+  },
+  {
+   "id": 168878,
+   "name": "Arroz blanco",
+   "aliases": [
+    "arroz blanco cocido",
+    "arroz cocido",
+    "arroz al vapor"
+   ],
+   "unit": "g",
+   "calories": 130,
+   "proteinG": 2.7,
+   "carbsG": 28.2,
+   "fatG": 0.3,
+   "cup": 158,
+   "gramsPerMl": 0.668
+  },
+  {
+   "id": 167665,
+   "name": "Arroz rojo",
+   "aliases": [
+    "arroz a la mexicana",
+    "arroz mexicano"
+   ],
+   "unit": "g",
+   "calories": 185,
+   "proteinG": 3.3,
+   "carbsG": 31.2,
+   "fatG": 5.3,
+   "cup": 116,
+   "gramsPerMl": 0.49
+  },
+  {
+   "id": 169737,
+   "name": "Pasta cocida",
+   "aliases": [
+    "pasta",
+    "espagueti",
+    "spaghetti",
+    "coditos",
+    "macarrones",
+    "tallarines"
+   ],
+   "unit": "g",
+   "calories": 158,
+   "proteinG": 5.8,
+   "carbsG": 30.9,
+   "fatG": 0.9,
+   "cup": 124,
+   "gramsPerMl": 0.524
+  },
+  {
+   "id": 2709161,
+   "name": "Sopa de fideo",
+   "aliases": [
+    "sopa aguada de fideo",
+    "fideo"
+   ],
+   "unit": "g",
+   "calories": 95,
+   "proteinG": 2.5,
+   "carbsG": 13.7,
+   "fatG": 3.3,
+   "cup": 245,
+   "gramsPerMl": 1.036
+  },
+  {
+   "id": 175200,
+   "name": "Frijoles de la olla",
+   "aliases": [
+    "frijoles de olla",
+    "frijoles cocidos",
+    "frijoles pintos",
+    "frijoles bayos"
+   ],
+   "unit": "g",
+   "calories": 143,
+   "proteinG": 9,
+   "carbsG": 26.2,
+   "fatG": 0.7,
+   "cup": 171,
+   "tbsp": 10.6,
+   "gramsPerMl": 0.723
+  },
+  {
+   "id": 173735,
+   "name": "Frijoles negros",
+   "aliases": [
+    "frijoles negros de olla",
+    "frijoles negros cocidos"
+   ],
+   "unit": "g",
+   "calories": 132,
+   "proteinG": 8.9,
+   "carbsG": 23.7,
+   "fatG": 0.5,
+   "cup": 172,
+   "gramsPerMl": 0.727
+  },
+  {
+   "id": 2707396,
+   "name": "Frijoles refritos",
+   "aliases": [
+    "refritos"
+   ],
+   "unit": "g",
+   "calories": 90,
+   "proteinG": 5,
+   "carbsG": 13.6,
+   "fatG": 2,
+   "cup": 260,
+   "gramsPerMl": 1.099
+  },
+  {
+   "id": 172421,
+   "name": "Lentejas",
+   "aliases": [
+    "lentejas cocidas"
+   ],
+   "unit": "g",
+   "calories": 116,
+   "proteinG": 9,
+   "carbsG": 20.1,
+   "fatG": 0.4,
+   "cup": 198,
+   "tbsp": 12.3,
+   "gramsPerMl": 0.837
+  },
+  {
+   "id": 173757,
+   "name": "Garbanzos",
+   "aliases": [
+    "garbanzos cocidos"
+   ],
+   "unit": "g",
+   "calories": 164,
+   "proteinG": 8.9,
+   "carbsG": 27.4,
+   "fatG": 2.6,
+   "cup": 164,
+   "gramsPerMl": 0.693
+  },
+  {
+   "id": 170438,
+   "name": "Papa cocida",
+   "aliases": [
+    "papa hervida"
+   ],
+   "unit": "g",
+   "calories": 87,
+   "proteinG": 1.9,
+   "carbsG": 20.1,
+   "fatG": 0.1,
+   "piece": 136,
+   "cup": 156,
+   "gramsPerMl": 0.659
+  },
+  {
+   "id": 170093,
+   "name": "Papa al horno",
+   "aliases": [
+    "papa horneada"
+   ],
+   "unit": "g",
+   "calories": 93,
+   "proteinG": 2.5,
+   "carbsG": 21.2,
+   "fatG": 0.1,
+   "piece": 173,
+   "sizes": {
+    "chico": 138,
+    "mediano": 173,
+    "grande": 299
+   }
+  },
+  {
+   "id": 168555,
+   "name": "Puré de papa",
+   "aliases": [],
+   "unit": "g",
+   "calories": 113,
+   "proteinG": 1.9,
+   "carbsG": 16.8,
+   "fatG": 4.2,
+   "cup": 210,
+   "gramsPerMl": 0.888
+  },
+  {
+   "id": 2709456,
+   "name": "Papas a la francesa",
+   "aliases": [],
+   "unit": "g",
+   "calories": 225,
+   "proteinG": 2.5,
+   "carbsG": 23.2,
+   "fatG": 14.1,
+   "cup": 60,
+   "gramsPerMl": 0.254
+  },
+  {
+   "id": 168483,
+   "name": "Camote",
+   "aliases": [
+    "camote cocido",
+    "camote horneado",
+    "camote al horno"
+   ],
+   "unit": "g",
+   "calories": 90,
+   "proteinG": 2,
+   "carbsG": 20.7,
+   "fatG": 0.2,
+   "piece": 114,
+   "cup": 200,
+   "gramsPerMl": 0.845
+  },
+  {
+   "id": 169999,
+   "name": "Elote",
+   "aliases": [
+    "elote cocido",
+    "maíz dulce",
+    "granos de elote"
+   ],
+   "unit": "g",
+   "calories": 96,
+   "proteinG": 3.4,
+   "carbsG": 21,
+   "fatG": 1.5,
+   "piece": 103,
+   "cup": 149,
+   "sizes": {
+    "chico": 89,
+    "mediano": 103,
+    "grande": 118
+   },
+   "gramsPerMl": 0.63
+  },
+  {
+   "id": 171477,
+   "name": "Pechuga de pollo asada",
+   "aliases": [
+    "pechuga",
+    "pechuga de pollo",
+    "pechuga asada",
+    "pechuga a la plancha",
+    "pechuga de pollo a la plancha",
+    "pollo a la plancha",
+    "pollo asado"
+   ],
+   "unit": "g",
+   "calories": 165,
+   "proteinG": 31,
+   "carbsG": 0,
+   "fatG": 3.6,
+   "cup": 140,
+   "gramsPerMl": 0.592
+  },
+  {
+   "id": 171478,
+   "name": "Pollo cocido",
+   "aliases": [
+    "pechuga cocida",
+    "pollo deshebrado",
+    "pechuga deshebrada",
+    "pollo hervido"
+   ],
+   "unit": "g",
+   "calories": 151,
+   "proteinG": 29,
+   "carbsG": 0,
+   "fatG": 3,
+   "cup": 140,
+   "gramsPerMl": 0.592
+  },
+  {
+   "id": 172388,
+   "name": "Muslo de pollo",
+   "aliases": [
+    "muslo de pollo asado"
+   ],
+   "unit": "g",
+   "calories": 179,
+   "proteinG": 24.8,
+   "carbsG": 0,
+   "fatG": 8.2,
+   "piece": 116
+  },
+  {
+   "id": 168727,
+   "name": "Bistec de res",
+   "aliases": [
+    "bistec",
+    "bistec asado",
+    "bistec de res asado",
+    "carne asada"
+   ],
+   "unit": "g",
+   "calories": 243,
+   "proteinG": 27,
+   "carbsG": 0,
+   "fatG": 14.2
+  },
+  {
+   "id": 172140,
+   "name": "Arrachera",
+   "aliases": [
+    "arrachera asada"
+   ],
+   "unit": "g",
+   "calories": 282,
+   "proteinG": 27.7,
+   "carbsG": 0,
+   "fatG": 19
+  },
+  {
+   "id": 174034,
+   "name": "Carne molida de res",
+   "aliases": [
+    "carne molida",
+    "molida de res"
+   ],
+   "unit": "g",
+   "calories": 256,
+   "proteinG": 27.7,
+   "carbsG": 0,
+   "fatG": 15.3
+  },
+  {
+   "id": 168250,
+   "name": "Lomo de cerdo",
+   "aliases": [
+    "lomo de puerco",
+    "filete de cerdo"
+   ],
+   "unit": "g",
+   "calories": 143,
+   "proteinG": 26.2,
+   "carbsG": 0,
+   "fatG": 3.5
+  },
+  {
+   "id": 167827,
+   "name": "Chuleta de cerdo",
+   "aliases": [
+    "chuleta de puerco",
+    "chuleta"
+   ],
+   "unit": "g",
+   "calories": 209,
+   "proteinG": 25.6,
+   "carbsG": 0,
+   "fatG": 11.1,
+   "piece": 157
+  },
+  {
+   "id": 2705864,
+   "name": "Carnitas",
+   "aliases": [],
+   "unit": "g",
+   "calories": 271,
+   "proteinG": 24.6,
+   "carbsG": 0,
+   "fatG": 18.3,
+   "cup": 135,
+   "gramsPerMl": 0.571
+  },
+  {
+   "id": 2706179,
+   "name": "Chorizo",
+   "aliases": [],
+   "unit": "g",
+   "calories": 341,
+   "proteinG": 19.3,
+   "carbsG": 2.6,
+   "fatG": 28.1
+  },
+  {
+   "id": 173863,
+   "name": "Jamón",
+   "aliases": [
+    "jamón de cerdo"
+   ],
+   "unit": "g",
+   "calories": 107,
+   "proteinG": 16.9,
+   "carbsG": 0.7,
+   "fatG": 4,
+   "piece": 13,
+   "slice": 13
+  },
+  {
+   "id": 2706217,
+   "name": "Jamón de pavo",
+   "aliases": [],
+   "unit": "g",
+   "calories": 106,
+   "proteinG": 14.8,
+   "carbsG": 2.2,
+   "fatG": 3.8
+  },
+  {
+   "id": 171625,
+   "name": "Salchicha de pavo",
+   "aliases": [],
+   "unit": "g",
+   "calories": 223,
+   "proteinG": 12.2,
+   "carbsG": 3.8,
+   "fatG": 17.3,
+   "piece": 45
+  },
+  {
+   "id": 172968,
+   "name": "Salchicha",
+   "aliases": [
+    "salchicha de cerdo"
+   ],
+   "unit": "g",
+   "calories": 290,
+   "proteinG": 10.3,
+   "carbsG": 4.2,
+   "fatG": 25.8,
+   "piece": 52
+  },
+  {
+   "id": 167914,
+   "name": "Tocino",
+   "aliases": [],
+   "unit": "g",
+   "calories": 548,
+   "proteinG": 35.7,
+   "carbsG": 1.4,
+   "fatG": 43.3,
+   "piece": 8.1,
+   "slice": 8.1
+  },
+  {
+   "id": 173709,
+   "name": "Atún en agua",
+   "aliases": [],
+   "unit": "g",
+   "calories": 86,
+   "proteinG": 19.4,
+   "carbsG": 0,
+   "fatG": 1,
+   "cup": 154,
+   "can": 165,
+   "gramsPerMl": 0.651
+  },
+  {
+   "id": 173708,
+   "name": "Atún en aceite",
+   "aliases": [],
+   "unit": "g",
+   "calories": 198,
+   "proteinG": 29.1,
+   "carbsG": 0,
+   "fatG": 8.2,
+   "cup": 146,
+   "can": 171,
+   "gramsPerMl": 0.617
+  },
+  {
+   "id": 175177,
+   "name": "Tilapia",
+   "aliases": [
+    "filete de tilapia",
+    "tilapia a la plancha"
+   ],
+   "unit": "g",
+   "calories": 128,
+   "proteinG": 26.2,
+   "carbsG": 0,
+   "fatG": 2.7,
+   "piece": 87
+  },
+  {
+   "id": 175168,
+   "name": "Salmón",
+   "aliases": [
+    "filete de salmón",
+    "salmón a la plancha"
+   ],
+   "unit": "g",
+   "calories": 206,
+   "proteinG": 22.1,
+   "carbsG": 0,
+   "fatG": 12.4
+  },
+  {
+   "id": 175180,
+   "name": "Camarones cocidos",
+   "aliases": [
+    "camarones"
+   ],
+   "unit": "g",
+   "calories": 99,
+   "proteinG": 24,
+   "carbsG": 0.2,
+   "fatG": 0.3
+  },
+  {
+   "id": 175140,
+   "name": "Sardinas en jitomate",
+   "aliases": [
+    "sardinas en tomate",
+    "sardinas en salsa de tomate"
+   ],
+   "unit": "g",
+   "calories": 185,
+   "proteinG": 20.9,
+   "carbsG": 0.5,
+   "fatG": 10.5,
+   "piece": 38,
+   "can": 370
+  },
+  {
+   "id": 171265,
+   "name": "Leche entera",
+   "aliases": [
+    "leche"
+   ],
+   "unit": "ml",
+   "calories": 62.9,
+   "proteinG": 3.2,
+   "carbsG": 5,
+   "fatG": 3.4,
+   "gramsPerMl": 1.031
+  },
+  {
+   "id": 171267,
+   "name": "Leche semidescremada",
+   "aliases": [
+    "leche semi"
+   ],
+   "unit": "ml",
+   "calories": 51.6,
+   "proteinG": 3.4,
+   "carbsG": 5,
+   "fatG": 2,
+   "gramsPerMl": 1.031
+  },
+  {
+   "id": 171269,
+   "name": "Leche descremada",
+   "aliases": [
+    "leche desnatada"
+   ],
+   "unit": "ml",
+   "calories": 35.2,
+   "proteinG": 3.5,
+   "carbsG": 5.1,
+   "fatG": 0.1,
+   "gramsPerMl": 1.035
+  },
+  {
+   "id": 170879,
+   "name": "Leche con chocolate",
+   "aliases": [
+    "leche chocolatada"
+   ],
+   "unit": "ml",
+   "calories": 87.6,
+   "proteinG": 3.3,
+   "carbsG": 10.9,
+   "fatG": 3.6,
+   "gramsPerMl": 1.055
+  },
+  {
+   "id": 2705472,
+   "name": "Chocolate caliente",
+   "aliases": [
+    "chocolate con leche",
+    "cocoa caliente"
+   ],
+   "unit": "ml",
+   "calories": 75.5,
+   "proteinG": 1.9,
+   "carbsG": 14.6,
+   "fatG": 1.1,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 171284,
+   "name": "Yogur natural",
+   "aliases": [
+    "yogurt natural",
+    "yoghurt natural"
+   ],
+   "unit": "g",
+   "calories": 61,
+   "proteinG": 3.5,
+   "carbsG": 4.7,
+   "fatG": 3.3,
+   "cup": 245,
+   "gramsPerMl": 1.036
+  },
+  {
+   "id": 171304,
+   "name": "Yogur griego natural",
+   "aliases": [
+    "yogur griego",
+    "yogurt griego",
+    "yogurt griego natural"
+   ],
+   "unit": "g",
+   "calories": 97,
+   "proteinG": 9,
+   "carbsG": 4,
+   "fatG": 5
+  },
+  {
+   "id": 170894,
+   "name": "Yogur griego sin grasa",
+   "aliases": [
+    "yogurt griego sin grasa"
+   ],
+   "unit": "g",
+   "calories": 59,
+   "proteinG": 10.2,
+   "carbsG": 3.6,
+   "fatG": 0.4,
+   "piece": 170
+  },
+  {
+   "id": 2705745,
+   "name": "Queso fresco",
+   "aliases": [],
+   "unit": "g",
+   "calories": 298,
+   "proteinG": 18.9,
+   "carbsG": 3,
+   "fatG": 23.4,
+   "slice": 21
+  },
+  {
+   "id": 173438,
+   "name": "Queso Chihuahua",
+   "aliases": [
+    "queso menonita"
+   ],
+   "unit": "g",
+   "calories": 374,
+   "proteinG": 21.6,
+   "carbsG": 5.6,
+   "fatG": 29.7,
+   "cup": 113,
+   "gramsPerMl": 0.478
+  },
+  {
+   "id": 170898,
+   "name": "Queso cotija",
+   "aliases": [],
+   "unit": "g",
+   "calories": 366,
+   "proteinG": 20,
+   "carbsG": 4,
+   "fatG": 30,
+   "tsp": 2.5
+  },
+  {
+   "id": 172201,
+   "name": "Queso añejo",
+   "aliases": [],
+   "unit": "g",
+   "calories": 373,
+   "proteinG": 21.4,
+   "carbsG": 4.6,
+   "fatG": 30,
+   "cup": 132,
+   "gramsPerMl": 0.558
+  },
+  {
+   "id": 170853,
+   "name": "Queso amarillo",
+   "aliases": [
+    "queso americano"
+   ],
+   "unit": "g",
+   "calories": 366,
+   "proteinG": 18.1,
+   "carbsG": 4.8,
+   "fatG": 30.7,
+   "piece": 21,
+   "slice": 21
+  },
+  {
+   "id": 170845,
+   "name": "Queso mozzarella",
+   "aliases": [
+    "mozzarella"
+   ],
+   "unit": "g",
+   "calories": 299,
+   "proteinG": 22.2,
+   "carbsG": 2.4,
+   "fatG": 22.1,
+   "cup": 112,
+   "gramsPerMl": 0.473
+  },
+  {
+   "id": 172182,
+   "name": "Queso cottage",
+   "aliases": [],
+   "unit": "g",
+   "calories": 81,
+   "proteinG": 10.5,
+   "carbsG": 4.8,
+   "fatG": 2.3,
+   "cup": 226,
+   "gramsPerMl": 0.955
+  },
+  {
+   "id": 171257,
+   "name": "Crema ácida",
+   "aliases": [
+    "crema"
+   ],
+   "unit": "g",
+   "calories": 198,
+   "proteinG": 2.4,
+   "carbsG": 4.6,
+   "fatG": 19.4,
+   "cup": 230,
+   "tbsp": 12,
+   "gramsPerMl": 0.972
+  },
+  {
+   "id": 173430,
+   "name": "Mantequilla",
+   "aliases": [],
+   "unit": "g",
+   "calories": 717,
+   "proteinG": 0.9,
+   "carbsG": 0.1,
+   "fatG": 81.1,
+   "tbsp": 14.2
+  },
+  {
+   "id": 173944,
+   "name": "Plátano",
+   "aliases": [
+    "banana",
+    "plátano tabasco"
+   ],
+   "unit": "g",
+   "calories": 89,
+   "proteinG": 1.1,
+   "carbsG": 22.8,
+   "fatG": 0.3,
+   "piece": 118,
+   "cup": 150,
+   "sizes": {
+    "chico": 101,
+    "mediano": 118,
+    "grande": 136
+   },
+   "gramsPerMl": 0.634
+  },
+  {
+   "id": 171688,
+   "name": "Manzana",
+   "aliases": [
+    "manzana roja",
+    "manzana verde",
+    "manzana amarilla"
+   ],
+   "unit": "g",
+   "calories": 52,
+   "proteinG": 0.3,
+   "carbsG": 13.8,
+   "fatG": 0.2,
+   "piece": 182,
+   "cup": 109,
+   "sizes": {
+    "chico": 149,
+    "mediano": 182,
+    "grande": 223
+   },
+   "gramsPerMl": 0.461
+  },
+  {
+   "id": 169097,
+   "name": "Naranja",
+   "aliases": [],
+   "unit": "g",
+   "calories": 47,
+   "proteinG": 0.9,
+   "carbsG": 11.8,
+   "fatG": 0.1,
+   "piece": 131,
+   "sizes": {
+    "chico": 96,
+    "mediano": 131,
+    "grande": 184
+   }
+  },
+  {
+   "id": 169105,
+   "name": "Mandarina",
+   "aliases": [],
+   "unit": "g",
+   "calories": 53,
+   "proteinG": 0.8,
+   "carbsG": 13.3,
+   "fatG": 0.3,
+   "piece": 88,
+   "sizes": {
+    "chico": 76,
+    "mediano": 88,
+    "grande": 120
+   }
+  },
+  {
+   "id": 169926,
+   "name": "Papaya",
+   "aliases": [],
+   "unit": "g",
+   "calories": 43,
+   "proteinG": 0.5,
+   "carbsG": 10.8,
+   "fatG": 0.3,
+   "cup": 145,
+   "gramsPerMl": 0.613
+  },
+  {
+   "id": 169910,
+   "name": "Mango",
+   "aliases": [],
+   "unit": "g",
+   "calories": 60,
+   "proteinG": 0.8,
+   "carbsG": 15,
+   "fatG": 0.4,
+   "cup": 165,
+   "gramsPerMl": 0.697
+  },
+  {
+   "id": 169124,
+   "name": "Piña",
+   "aliases": [],
+   "unit": "g",
+   "calories": 50,
+   "proteinG": 0.5,
+   "carbsG": 13.1,
+   "fatG": 0.1,
+   "cup": 165,
+   "slice": 84,
+   "gramsPerMl": 0.697
+  },
+  {
+   "id": 167765,
+   "name": "Sandía",
+   "aliases": [],
+   "unit": "g",
+   "calories": 30,
+   "proteinG": 0.6,
+   "carbsG": 7.6,
+   "fatG": 0.2,
+   "cup": 152,
+   "slice": 286,
+   "gramsPerMl": 0.642
+  },
+  {
+   "id": 169092,
+   "name": "Melón",
+   "aliases": [],
+   "unit": "g",
+   "calories": 34,
+   "proteinG": 0.8,
+   "carbsG": 8.2,
+   "fatG": 0.2,
+   "cup": 160,
+   "gramsPerMl": 0.676
+  },
+  {
+   "id": 167762,
+   "name": "Fresas",
+   "aliases": [],
+   "unit": "g",
+   "calories": 32,
+   "proteinG": 0.7,
+   "carbsG": 7.7,
+   "fatG": 0.3,
+   "piece": 12,
+   "cup": 144,
+   "gramsPerMl": 0.609
+  },
+  {
+   "id": 174683,
+   "name": "Uvas",
+   "aliases": [],
+   "unit": "g",
+   "calories": 69,
+   "proteinG": 0.7,
+   "carbsG": 18.1,
+   "fatG": 0.2,
+   "piece": 4.9,
+   "cup": 151,
+   "gramsPerMl": 0.638
+  },
+  {
+   "id": 169118,
+   "name": "Pera",
+   "aliases": [],
+   "unit": "g",
+   "calories": 57,
+   "proteinG": 0.4,
+   "carbsG": 15.2,
+   "fatG": 0.1,
+   "piece": 178,
+   "sizes": {
+    "chico": 148,
+    "mediano": 178,
+    "grande": 230
+   }
+  },
+  {
+   "id": 173044,
+   "name": "Guayaba",
+   "aliases": [],
+   "unit": "g",
+   "calories": 68,
+   "proteinG": 2.6,
+   "carbsG": 14.3,
+   "fatG": 1,
+   "piece": 55,
+   "cup": 165,
+   "gramsPerMl": 0.697
+  },
+  {
+   "id": 168153,
+   "name": "Kiwi",
+   "aliases": [],
+   "unit": "g",
+   "calories": 61,
+   "proteinG": 1.1,
+   "carbsG": 14.7,
+   "fatG": 0.5,
+   "piece": 69
+  },
+  {
+   "id": 174673,
+   "name": "Toronja",
+   "aliases": [],
+   "unit": "g",
+   "calories": 42,
+   "proteinG": 0.8,
+   "carbsG": 10.7,
+   "fatG": 0.1,
+   "piece": 246
+  },
+  {
+   "id": 169928,
+   "name": "Durazno",
+   "aliases": [],
+   "unit": "g",
+   "calories": 39,
+   "proteinG": 0.9,
+   "carbsG": 9.5,
+   "fatG": 0.3,
+   "piece": 150,
+   "sizes": {
+    "chico": 130,
+    "mediano": 150,
+    "grande": 175
+   }
+  },
+  {
+   "id": 168155,
+   "name": "Limón",
+   "aliases": [],
+   "unit": "g",
+   "calories": 30,
+   "proteinG": 0.7,
+   "carbsG": 10.5,
+   "fatG": 0.2,
+   "piece": 67
+  },
+  {
+   "id": 171706,
+   "name": "Aguacate",
+   "aliases": [
+    "aguacate hass"
+   ],
+   "unit": "g",
+   "calories": 167,
+   "proteinG": 2,
+   "carbsG": 8.6,
+   "fatG": 15.4,
+   "piece": 136,
+   "cup": 230,
+   "gramsPerMl": 0.972
+  },
+  {
+   "id": 169949,
+   "name": "Ciruela",
+   "aliases": [],
+   "unit": "g",
+   "calories": 46,
+   "proteinG": 0.7,
+   "carbsG": 11.4,
+   "fatG": 0.3,
+   "piece": 66
+  },
+  {
+   "id": 171711,
+   "name": "Moras azules",
+   "aliases": [
+    "blueberries"
+   ],
+   "unit": "g",
+   "calories": 57,
+   "proteinG": 0.7,
+   "carbsG": 14.5,
+   "fatG": 0.3,
+   "cup": 148,
+   "gramsPerMl": 0.626
+  },
+  {
+   "id": 167755,
+   "name": "Frambuesas",
+   "aliases": [],
+   "unit": "g",
+   "calories": 52,
+   "proteinG": 1.2,
+   "carbsG": 11.9,
+   "fatG": 0.7,
+   "cup": 123,
+   "gramsPerMl": 0.52
+  },
+  {
+   "id": 167750,
+   "name": "Tuna",
+   "aliases": [
+    "tuna roja",
+    "tuna verde"
+   ],
+   "unit": "g",
+   "calories": 41,
+   "proteinG": 0.7,
+   "carbsG": 9.6,
+   "fatG": 0.5,
+   "piece": 103
+  },
+  {
+   "id": 170457,
+   "name": "Jitomate",
+   "aliases": [
+    "tomate rojo",
+    "jitomate saladet",
+    "tomate saladet"
+   ],
+   "unit": "g",
+   "calories": 18,
+   "proteinG": 0.9,
+   "carbsG": 3.9,
+   "fatG": 0.2,
+   "piece": 62,
+   "cup": 180,
+   "gramsPerMl": 0.761
+  },
+  {
+   "id": 168566,
+   "name": "Tomate verde",
+   "aliases": [
+    "tomatillo",
+    "tomate de cáscara"
+   ],
+   "unit": "g",
+   "calories": 32,
+   "proteinG": 1,
+   "carbsG": 5.8,
+   "fatG": 1,
+   "piece": 34
+  },
+  {
+   "id": 170000,
+   "name": "Cebolla",
+   "aliases": [
+    "cebolla blanca"
+   ],
+   "unit": "g",
+   "calories": 40,
+   "proteinG": 1.1,
+   "carbsG": 9.3,
+   "fatG": 0.1,
+   "piece": 110,
+   "cup": 160,
+   "tbsp": 10,
+   "gramsPerMl": 0.676
+  },
+  {
+   "id": 168576,
+   "name": "Chile jalapeño",
+   "aliases": [
+    "jalapeño"
+   ],
+   "unit": "g",
+   "calories": 29,
+   "proteinG": 0.9,
+   "carbsG": 6.5,
+   "fatG": 0.4,
+   "piece": 14
+  },
+  {
+   "id": 169395,
+   "name": "Chile serrano",
+   "aliases": [],
+   "unit": "g",
+   "calories": 32,
+   "proteinG": 1.7,
+   "carbsG": 6.7,
+   "fatG": 0.4,
+   "piece": 6.1
+  },
+  {
+   "id": 169388,
+   "name": "Nopales",
+   "aliases": [
+    "nopalitos",
+    "nopales cocidos"
+   ],
+   "unit": "g",
+   "calories": 15,
+   "proteinG": 1.4,
+   "carbsG": 3.3,
+   "fatG": 0.1,
+   "piece": 29,
+   "cup": 149,
+   "gramsPerMl": 0.63
+  },
+  {
+   "id": 169247,
+   "name": "Lechuga",
+   "aliases": [
+    "lechuga romana"
+   ],
+   "unit": "g",
+   "calories": 17,
+   "proteinG": 1.2,
+   "carbsG": 3.3,
+   "fatG": 0.3,
+   "cup": 47,
+   "gramsPerMl": 0.199
+  },
+  {
+   "id": 170393,
+   "name": "Zanahoria",
+   "aliases": [],
+   "unit": "g",
+   "calories": 41,
+   "proteinG": 0.9,
+   "carbsG": 9.6,
+   "fatG": 0.2,
+   "piece": 61,
+   "cup": 128,
+   "gramsPerMl": 0.541
+  },
+  {
+   "id": 168409,
+   "name": "Pepino",
+   "aliases": [],
+   "unit": "g",
+   "calories": 15,
+   "proteinG": 0.7,
+   "carbsG": 3.6,
+   "fatG": 0.1,
+   "piece": 301,
+   "cup": 104,
+   "gramsPerMl": 0.44
+  },
+  {
+   "id": 169967,
+   "name": "Brócoli",
+   "aliases": [
+    "brócoli cocido"
+   ],
+   "unit": "g",
+   "calories": 35,
+   "proteinG": 2.4,
+   "carbsG": 7.2,
+   "fatG": 0.4,
+   "cup": 156,
+   "gramsPerMl": 0.659
+  },
+  {
+   "id": 169291,
+   "name": "Calabacita",
+   "aliases": [
+    "calabaza italiana",
+    "zucchini"
+   ],
+   "unit": "g",
+   "calories": 17,
+   "proteinG": 1.2,
+   "carbsG": 3.1,
+   "fatG": 0.3,
+   "piece": 196,
+   "cup": 124,
+   "gramsPerMl": 0.524
+  },
+  {
+   "id": 170403,
+   "name": "Chayote",
+   "aliases": [
+    "chayote cocido"
+   ],
+   "unit": "g",
+   "calories": 24,
+   "proteinG": 0.6,
+   "carbsG": 5.1,
+   "fatG": 0.5,
+   "cup": 160,
+   "gramsPerMl": 0.676
+  },
+  {
+   "id": 168462,
+   "name": "Espinacas",
+   "aliases": [],
+   "unit": "g",
+   "calories": 23,
+   "proteinG": 2.9,
+   "carbsG": 3.6,
+   "fatG": 0.4,
+   "cup": 30,
+   "gramsPerMl": 0.127
+  },
+  {
+   "id": 169251,
+   "name": "Champiñones",
+   "aliases": [],
+   "unit": "g",
+   "calories": 22,
+   "proteinG": 3.1,
+   "carbsG": 3.3,
+   "fatG": 0.3,
+   "piece": 18,
+   "cup": 70,
+   "gramsPerMl": 0.296
+  },
+  {
+   "id": 169141,
+   "name": "Ejotes",
+   "aliases": [
+    "ejotes cocidos"
+   ],
+   "unit": "g",
+   "calories": 35,
+   "proteinG": 1.9,
+   "carbsG": 7.9,
+   "fatG": 0.3,
+   "cup": 125,
+   "gramsPerMl": 0.528
+  },
+  {
+   "id": 170017,
+   "name": "Chícharos",
+   "aliases": [
+    "chícharos cocidos"
+   ],
+   "unit": "g",
+   "calories": 78,
+   "proteinG": 5.2,
+   "carbsG": 14.3,
+   "fatG": 0.3,
+   "cup": 160,
+   "gramsPerMl": 0.676
+  },
+  {
+   "id": 170108,
+   "name": "Pimiento morrón",
+   "aliases": [
+    "morrón",
+    "pimiento rojo"
+   ],
+   "unit": "g",
+   "calories": 26,
+   "proteinG": 1,
+   "carbsG": 6,
+   "fatG": 0.3,
+   "cup": 149,
+   "gramsPerMl": 0.63
+  },
+  {
+   "id": 169986,
+   "name": "Coliflor",
+   "aliases": [],
+   "unit": "g",
+   "calories": 25,
+   "proteinG": 1.9,
+   "carbsG": 5,
+   "fatG": 0.3,
+   "cup": 107,
+   "gramsPerMl": 0.452
+  },
+  {
+   "id": 169975,
+   "name": "Col",
+   "aliases": [
+    "repollo"
+   ],
+   "unit": "g",
+   "calories": 25,
+   "proteinG": 1.3,
+   "carbsG": 5.8,
+   "fatG": 0.1,
+   "cup": 70,
+   "gramsPerMl": 0.296
+  },
+  {
+   "id": 169988,
+   "name": "Apio",
+   "aliases": [],
+   "unit": "g",
+   "calories": 14,
+   "proteinG": 0.7,
+   "carbsG": 3,
+   "fatG": 0.2,
+   "cup": 101,
+   "gramsPerMl": 0.427
+  },
+  {
+   "id": 2709738,
+   "name": "Salsa roja",
+   "aliases": [
+    "salsa"
+   ],
+   "unit": "g",
+   "calories": 34,
+   "proteinG": 1.4,
+   "carbsG": 6.7,
+   "fatG": 0.2,
+   "cup": 256,
+   "tbsp": 16,
+   "gramsPerMl": 1.082
+  },
+  {
+   "id": 2709743,
+   "name": "Salsa verde",
+   "aliases": [],
+   "unit": "g",
+   "calories": 38,
+   "proteinG": 1.1,
+   "carbsG": 6.4,
+   "fatG": 0.9,
+   "cup": 246,
+   "tbsp": 15,
+   "gramsPerMl": 1.04
+  },
+  {
+   "id": 2709737,
+   "name": "Pico de gallo",
+   "aliases": [
+    "salsa mexicana"
+   ],
+   "unit": "g",
+   "calories": 17,
+   "proteinG": 0.7,
+   "carbsG": 3.7,
+   "fatG": 0.1,
+   "cup": 240,
+   "gramsPerMl": 1.014
+  },
+  {
+   "id": 2709307,
+   "name": "Guacamole",
+   "aliases": [],
+   "unit": "g",
+   "calories": 155,
+   "proteinG": 2,
+   "carbsG": 8.5,
+   "fatG": 14.2,
+   "tbsp": 15
+  },
+  {
+   "id": 170567,
+   "name": "Almendras",
+   "aliases": [],
+   "unit": "g",
+   "calories": 579,
+   "proteinG": 21.2,
+   "carbsG": 21.6,
+   "fatG": 49.9,
+   "piece": 1.2,
+   "cup": 143,
+   "gramsPerMl": 0.604
+  },
+  {
+   "id": 170182,
+   "name": "Nuez",
+   "aliases": [
+    "nuez pecana",
+    "nuez encarcelada"
+   ],
+   "unit": "g",
+   "calories": 691,
+   "proteinG": 9.2,
+   "carbsG": 13.9,
+   "fatG": 72,
+   "piece": 1.5,
+   "cup": 109,
+   "gramsPerMl": 0.461
+  },
+  {
+   "id": 170187,
+   "name": "Nuez de Castilla",
+   "aliases": [],
+   "unit": "g",
+   "calories": 654,
+   "proteinG": 15.2,
+   "carbsG": 13.7,
+   "fatG": 65.2,
+   "piece": 2,
+   "cup": 117,
+   "gramsPerMl": 0.495
+  },
+  {
+   "id": 173806,
+   "name": "Cacahuates",
+   "aliases": [
+    "maní",
+    "cacahuates tostados"
+   ],
+   "unit": "g",
+   "calories": 587,
+   "proteinG": 24.4,
+   "carbsG": 21.3,
+   "fatG": 49.7,
+   "piece": 1,
+   "cup": 146,
+   "gramsPerMl": 0.617
+  },
+  {
+   "id": 170185,
+   "name": "Pistaches",
+   "aliases": [
+    "pistachos"
+   ],
+   "unit": "g",
+   "calories": 572,
+   "proteinG": 21.1,
+   "carbsG": 28.3,
+   "fatG": 45.8,
+   "piece": 0.7,
+   "cup": 123,
+   "gramsPerMl": 0.52
+  },
+  {
+   "id": 170571,
+   "name": "Nuez de la India",
+   "aliases": [
+    "marañón",
+    "anacardos"
+   ],
+   "unit": "g",
+   "calories": 574,
+   "proteinG": 15.3,
+   "carbsG": 32.7,
+   "fatG": 46.4,
+   "cup": 137,
+   "tbsp": 8.6,
+   "gramsPerMl": 0.579
+  },
+  {
+   "id": 170554,
+   "name": "Chía",
+   "aliases": [
+    "semillas de chía"
+   ],
+   "unit": "g",
+   "calories": 486,
+   "proteinG": 16.5,
+   "carbsG": 42.1,
+   "fatG": 30.7
+  },
+  {
+   "id": 172470,
+   "name": "Crema de cacahuate",
+   "aliases": [
+    "crema de maní",
+    "mantequilla de maní",
+    "mantequilla de cacahuate"
+   ],
+   "unit": "g",
+   "calories": 598,
+   "proteinG": 22.2,
+   "carbsG": 22.3,
+   "fatG": 51.4,
+   "tbsp": 16
+  },
+  {
+   "id": 172370,
+   "name": "Aceite vegetal",
+   "aliases": [
+    "aceite",
+    "aceite de cocina",
+    "aceite de canola",
+    "aceite de maíz",
+    "aceite de soya"
+   ],
+   "unit": "g",
+   "calories": 884,
+   "proteinG": 0,
+   "carbsG": 0,
+   "fatG": 100,
+   "cup": 218,
+   "tbsp": 13.6,
+   "tsp": 4.5,
+   "gramsPerMl": 0.921
+  },
+  {
+   "id": 171413,
+   "name": "Aceite de oliva",
+   "aliases": [],
+   "unit": "g",
+   "calories": 884,
+   "proteinG": 0,
+   "carbsG": 0,
+   "fatG": 100,
+   "cup": 216,
+   "tbsp": 13.5,
+   "tsp": 4.5,
+   "gramsPerMl": 0.913
+  },
+  {
+   "id": 171009,
+   "name": "Mayonesa",
+   "aliases": [],
+   "unit": "g",
+   "calories": 680,
+   "proteinG": 1,
+   "carbsG": 0.6,
+   "fatG": 74.9,
+   "cup": 220,
+   "tbsp": 13.8,
+   "gramsPerMl": 0.93
+  },
+  {
+   "id": 169655,
+   "name": "Azúcar",
+   "aliases": [
+    "azúcar blanca",
+    "azúcar refinada",
+    "azúcar estándar"
+   ],
+   "unit": "g",
+   "calories": 387,
+   "proteinG": 0,
+   "carbsG": 100,
+   "fatG": 0,
+   "cup": 200,
+   "tsp": 4.2,
+   "gramsPerMl": 0.845
+  },
+  {
+   "id": 168833,
+   "name": "Azúcar morena",
+   "aliases": [
+    "azúcar mascabado"
+   ],
+   "unit": "g",
+   "calories": 380,
+   "proteinG": 0.1,
+   "carbsG": 98.1,
+   "fatG": 0,
+   "cup": 145,
+   "tsp": 3,
+   "gramsPerMl": 0.613
+  },
+  {
+   "id": 169640,
+   "name": "Miel",
+   "aliases": [
+    "miel de abeja"
+   ],
+   "unit": "g",
+   "calories": 304,
+   "proteinG": 0.3,
+   "carbsG": 82.4,
+   "fatG": 0,
+   "cup": 339,
+   "tbsp": 21,
+   "gramsPerMl": 1.433
+  },
+  {
+   "id": 169641,
+   "name": "Mermelada",
+   "aliases": [
+    "mermelada de fresa",
+    "mermelada de durazno",
+    "mermelada de zarzamora"
+   ],
+   "unit": "g",
+   "calories": 278,
+   "proteinG": 0.4,
+   "carbsG": 68.9,
+   "fatG": 0.1,
+   "tbsp": 20
+  },
+  {
+   "id": 169661,
+   "name": "Miel de maple",
+   "aliases": [
+    "jarabe de maple"
+   ],
+   "unit": "g",
+   "calories": 260,
+   "proteinG": 0,
+   "carbsG": 67,
+   "fatG": 0.1,
+   "cup": 315,
+   "tbsp": 20,
+   "gramsPerMl": 1.331
+  },
+  {
+   "id": 170273,
+   "name": "Chocolate amargo",
+   "aliases": [
+    "chocolate oscuro"
+   ],
+   "unit": "g",
+   "calories": 598,
+   "proteinG": 7.8,
+   "carbsG": 45.9,
+   "fatG": 42.6
+  },
+  {
+   "id": 169596,
+   "name": "Gelatina",
+   "aliases": [
+    "gelatina de agua"
+   ],
+   "unit": "g",
+   "calories": 60,
+   "proteinG": 1.2,
+   "carbsG": 14.2,
+   "fatG": 0,
+   "cup": 270,
+   "gramsPerMl": 1.141
+  },
+  {
+   "id": 167575,
+   "name": "Helado de vainilla",
+   "aliases": [],
+   "unit": "g",
+   "calories": 207,
+   "proteinG": 3.5,
+   "carbsG": 23.6,
+   "fatG": 11,
+   "cup": 132,
+   "gramsPerMl": 0.558
+  },
+  {
+   "id": 168809,
+   "name": "Helado de chocolate",
+   "aliases": [],
+   "unit": "g",
+   "calories": 216,
+   "proteinG": 3.8,
+   "carbsG": 28.2,
+   "fatG": 11,
+   "cup": 132,
+   "gramsPerMl": 0.558
+  },
+  {
+   "id": 2705683,
+   "name": "Flan",
+   "aliases": [],
+   "unit": "g",
+   "calories": 178,
+   "proteinG": 5.2,
+   "carbsG": 28.2,
+   "fatG": 4.9,
+   "cup": 260,
+   "gramsPerMl": 1.099
+  },
+  {
+   "id": 167959,
+   "name": "Palomitas naturales",
+   "aliases": [
+    "palomitas de maíz naturales"
+   ],
+   "unit": "g",
+   "calories": 387,
+   "proteinG": 12.9,
+   "carbsG": 77.8,
+   "fatG": 4.5,
+   "cup": 8,
+   "gramsPerMl": 0.034
+  },
+  {
+   "id": 169677,
+   "name": "Papas fritas de bolsa",
+   "aliases": [
+    "papitas",
+    "papas de bolsa",
+    "chips de papa"
+   ],
+   "unit": "g",
+   "calories": 532,
+   "proteinG": 6.4,
+   "carbsG": 53.8,
+   "fatG": 34,
+   "piece": 1.3
+  },
+  {
+   "id": 174852,
+   "name": "Refresco de cola",
+   "aliases": [
+    "refresco",
+    "coca cola",
+    "coca"
+   ],
+   "unit": "ml",
+   "calories": 43.6,
+   "proteinG": 0,
+   "carbsG": 10.8,
+   "fatG": 0.3,
+   "piece": 356.4,
+   "can": 356.4,
+   "gramsPerMl": 1.038
+  },
+  {
+   "id": 175099,
+   "name": "Refresco de dieta",
+   "aliases": [
+    "refresco light",
+    "refresco sin azúcar",
+    "coca light",
+    "coca cola light",
+    "coca zero",
+    "coca cola zero"
+   ],
+   "unit": "ml",
+   "calories": 2,
+   "proteinG": 0.1,
+   "carbsG": 0.3,
+   "fatG": 0,
+   "piece": 354.7,
+   "can": 354.7,
+   "gramsPerMl": 1.001
+  },
+  {
+   "id": 169098,
+   "name": "Jugo de naranja",
+   "aliases": [
+    "jugo de naranja natural"
+   ],
+   "unit": "ml",
+   "calories": 47.2,
+   "proteinG": 0.7,
+   "carbsG": 10.9,
+   "fatG": 0.2,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 171890,
+   "name": "Café negro",
+   "aliases": [
+    "café",
+    "café americano"
+   ],
+   "unit": "ml",
+   "calories": 1,
+   "proteinG": 0.1,
+   "carbsG": 0,
+   "fatG": 0,
+   "gramsPerMl": 1.001
+  },
+  {
+   "id": 173227,
+   "name": "Té",
+   "aliases": [
+    "té negro",
+    "té verde",
+    "té de manzanilla",
+    "té de hierbas"
+   ],
+   "unit": "ml",
+   "calories": 1,
+   "proteinG": 0,
+   "carbsG": 0.3,
+   "fatG": 0,
+   "gramsPerMl": 1.001
+  },
+  {
+   "id": 173647,
+   "name": "Agua",
+   "aliases": [
+    "agua natural",
+    "agua simple",
+    "agua purificada"
+   ],
+   "unit": "ml",
+   "calories": 0,
+   "proteinG": 0,
+   "carbsG": 0,
+   "fatG": 0,
+   "gramsPerMl": 1.001
+  },
+  {
+   "id": 168746,
+   "name": "Cerveza",
+   "aliases": [
+    "chela"
+   ],
+   "unit": "ml",
+   "calories": 43.2,
+   "proteinG": 0.5,
+   "carbsG": 3.6,
+   "fatG": 0,
+   "piece": 354.5,
+   "can": 354.5,
+   "gramsPerMl": 1.004
+  },
+  {
+   "id": 168749,
+   "name": "Cerveza light",
+   "aliases": [
+    "chela light",
+    "cerveza ligera"
+   ],
+   "unit": "ml",
+   "calories": 28.9,
+   "proteinG": 0.2,
+   "carbsG": 1.6,
+   "fatG": 0,
+   "piece": 354.9,
+   "can": 354.9,
+   "gramsPerMl": 0.998
+  },
+  {
+   "id": 173190,
+   "name": "Vino tinto",
+   "aliases": [],
+   "unit": "ml",
+   "calories": 84.5,
+   "proteinG": 0.1,
+   "carbsG": 2.6,
+   "fatG": 0,
+   "piece": 147.9,
+   "gramsPerMl": 0.994
+  },
+  {
+   "id": 174837,
+   "name": "Vino blanco",
+   "aliases": [],
+   "unit": "ml",
+   "calories": 81.5,
+   "proteinG": 0.1,
+   "carbsG": 2.6,
+   "fatG": 0,
+   "piece": 147.9,
+   "gramsPerMl": 0.994
+  },
+  {
+   "id": 174815,
+   "name": "Tequila",
+   "aliases": [
+    "mezcal",
+    "ron",
+    "vodka",
+    "whisky",
+    "ginebra"
+   ],
+   "unit": "ml",
+   "calories": 217.1,
+   "proteinG": 0,
+   "carbsG": 0,
+   "fatG": 0,
+   "piece": 44.7,
+   "gramsPerMl": 0.94
+  },
+  {
+   "id": 2710602,
+   "name": "Agua de horchata",
+   "aliases": [
+    "horchata"
+   ],
+   "unit": "ml",
+   "calories": 92.2,
+   "proteinG": 1.1,
+   "carbsG": 21.4,
+   "fatG": 0.1,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 2710607,
+   "name": "Atole",
+   "aliases": [
+    "atole de masa",
+    "atole de maíz"
+   ],
+   "unit": "ml",
+   "calories": 90.1,
+   "proteinG": 1.8,
+   "carbsG": 17.1,
+   "fatG": 1.6,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 2710605,
+   "name": "Atole de avena",
+   "aliases": [],
+   "unit": "ml",
+   "calories": 87,
+   "proteinG": 1.8,
+   "carbsG": 16.2,
+   "fatG": 1.7,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 2710608,
+   "name": "Champurrado",
+   "aliases": [
+    "atole de chocolate"
+   ],
+   "unit": "ml",
+   "calories": 108,
+   "proteinG": 1.9,
+   "carbsG": 21.3,
+   "fatG": 1.9,
+   "gramsPerMl": 1.048
+  },
+  {
+   "id": 173210,
+   "name": "Bebida energética",
+   "aliases": [
+    "red bull"
+   ],
+   "unit": "ml",
+   "calories": 44.7,
+   "proteinG": 0.5,
+   "carbsG": 10.6,
+   "fatG": 0,
+   "piece": 248.4,
+   "can": 248.4,
+   "gramsPerMl": 1.039
+  },
+  {
+   "id": 2708570,
+   "name": "Tamal",
+   "aliases": [
+    "tamal de pollo",
+    "tamal de cerdo",
+    "tamal de puerco"
+   ],
+   "unit": "g",
+   "calories": 174,
+   "proteinG": 7.4,
+   "carbsG": 15.8,
+   "fatG": 9,
+   "piece": 140
+  },
+  {
+   "id": 2706463,
+   "name": "Ceviche de pescado",
+   "aliases": [
+    "ceviche"
+   ],
+   "unit": "g",
+   "calories": 63,
+   "proteinG": 10.5,
+   "carbsG": 3.6,
+   "fatG": 0.8,
+   "cup": 250,
+   "gramsPerMl": 1.057
+  }
+ ]
+}
