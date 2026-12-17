@@ -1,0 +1,51 @@
+# EAS reads this file instead of .gitignore, so it repeats .gitignore except for
+# the Samsung Health SDK and .env: the build needs the .aar and the Gemini key,
+# and git must not have either. The tests stay out too: they run on the
+# computer and the build does not use them.
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+.gradle/
+modules/*/android/build/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+vendor/samsung-health/*
+!vendor/samsung-health/*.aar
+
+tests/
