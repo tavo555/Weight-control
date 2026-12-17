@@ -1,0 +1,89 @@
+{
+  "expo": {
+    "name": "Weight Control",
+    "slug": "weight-control",
+    "scheme": "weightcontrol",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.weightcontrol.app"
+    },
+    "android": {
+      "package": "com.weightcontrol.app",
+      "permissions": [
+        "android.permission.health.READ_WEIGHT",
+        "android.permission.health.READ_BODY_FAT",
+        "android.permission.health.READ_BODY_WATER_MASS",
+        "android.permission.health.READ_BONE_MASS",
+        "android.permission.health.READ_LEAN_BODY_MASS",
+        "android.permission.health.READ_TOTAL_CALORIES_BURNED",
+        "android.permission.health.READ_ACTIVE_CALORIES_BURNED",
+        "android.permission.health.READ_BASAL_METABOLIC_RATE",
+        "android.permission.health.READ_STEPS",
+        "android.permission.health.READ_NUTRITION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#142157",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-router",
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#142157",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#142157"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Weight Control usa la cámara para identificar tu comida en una foto.",
+          "photosPermission": "Weight Control accede a tus fotos para identificar comida que ya fotografiaste."
+        }
+      ],
+      "react-native-health-connect",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "minSdkVersion": 29
+          }
+        }
+      ],
+      "./modules/samsung-health/app.plugin.js"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "324a44a1-1639-477f-82e1-87584d15cc34"
+      }
+    }
+  }
+}

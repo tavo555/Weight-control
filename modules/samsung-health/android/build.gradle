@@ -1,0 +1,36 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.samsunghealth'
+version = '1.0.0'
+
+// Samsung's license does not allow redistributing the SDK, so it stays out of the
+// repository. Without it the module builds a stand-in that reports it is missing.
+def samsungHealthSdk = fileTree(dir: "${rootDir}/../vendor/samsung-health", include: ['*.aar'])
+def hasSamsungHealthSdk = !samsungHealthSdk.isEmpty()
+logger.lifecycle("samsung-health: SDK ${hasSamsungHealthSdk ? 'found' : 'NOT found'} in vendor/samsung-health")
+
+android {
+  namespace "expo.modules.samsunghealth"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+  sourceSets {
+    main {
+      java.srcDirs += hasSamsungHealthSdk ? 'src/sdk/java' : 'src/stub/java'
+    }
+  }
+}
+
+dependencies {
+  if (hasSamsungHealthSdk) {
+    // A library cannot package a local AAR: it only compiles against it here, and
+    // the app packages it (app.plugin.js).
+    compileOnly samsungHealthSdk
+    implementation 'com.google.code.gson:gson:2.10.1'
+    implementation "org.jetbrains.kotlin:kotlin-parcelize-runtime:${kotlinVersion}"
+  }
+}
